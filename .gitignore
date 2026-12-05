@@ -1,0 +1,21 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+*/build/
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 密钥与本地配置
+*.jks
+*.keystore
+.env
